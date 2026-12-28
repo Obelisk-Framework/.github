@@ -1,10 +1,10 @@
-<img src="https://raw.githubusercontent.com/Obelisk-Framework/framework/main/assets/logo.png" alt="Obelisk Framework" width="120">
+<p align="center"><img src="https://raw.githubusercontent.com/Obelisk-Framework/framework/main/assets/logo.png" alt="Obelisk Framework" width="120"></p>
 
-# Obelisk Framework
+<h1 align="center">Obelisk Framework</h1>
 
-**A developer-first framework for building FiveM roleplay servers.**
+<p align="center">A developer-first framework for building FiveM roleplay servers.</p>
 
-Lua at the core. Vue 3 in the interface. MySQL/MariaDB and PostgreSQL behind one ORM.
+<p align="center">Built with Lua and Vue 3, Obelisk supports MySQL, MariaDB, and PostgreSQL through a unified ORM.</p>
 
 ## Start here
 
